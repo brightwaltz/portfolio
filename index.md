@@ -203,4 +203,4 @@ lang: ja
 ---
 
 ## Contact {#contact}
-研究・教育・社会実装に関するご相談は、<a href="https://brightwaltz.mystrikingly.com/#contact" target="_blank">個人サイト</a>から。
+研究・教育・社会実装に関するご相談は、<a href="https://brightwaltz.github.io/contact/">問い合わせ窓口</a>のフォームから。
