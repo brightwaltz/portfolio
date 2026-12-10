@@ -202,4 +202,4 @@ See <a href="https://brightwaltz.mystrikingly.com/#portfolio" target="_blank">pe
 ---
 
 ## Contact {#contact}
-For inquiries about research, education, and social implementation, please contact me via the <a href="https://brightwaltz.mystrikingly.com/#contact" target="_blank">personal site</a>.
+For inquiries about research, education, and social implementation, please use the form on the <a href="https://brightwaltz.github.io/contact/#en">contact page</a>.
